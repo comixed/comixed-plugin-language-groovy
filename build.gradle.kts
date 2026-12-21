@@ -91,7 +91,7 @@ dependencies {
     )
 
     // Tests.
-    testImplementation("org.junit.jupiter:junit-jupiter:5.13.4")
+    testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
     testImplementation("org.mockito:mockito-core:5.25.0")
     testImplementation("org.mockito:mockito-junit-jupiter:5.25.0")
 }
