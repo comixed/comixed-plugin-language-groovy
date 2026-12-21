@@ -24,6 +24,7 @@ import groovy.lang.Script;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 import lombok.extern.log4j.Log4j2;
 import org.comixedproject.model.plugin.LibraryPlugin;
 import org.comixedproject.model.plugin.LibraryPluginProperty;
@@ -111,7 +112,7 @@ public class GroovyPluginRuntime extends AbstractPluginRuntime {
   }
 
   @Override
-  public void execute(final LibraryPlugin libraryPlugin, final List<Long> comicBookIds) {
+  public void execute(final LibraryPlugin libraryPlugin, final Set<Long> comicBookIds) {
     final var shell = doCreatePluginShell();
     try {
       log.trace("Executing libraryPlugin: {}", libraryPlugin.getName());

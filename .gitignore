@@ -3,7 +3,9 @@
 
 # Build and IDE directories
 target
+build
 .idea
+.gradle
 CHANGELOG.md
 
 # Log file
@@ -17,6 +19,7 @@ CHANGELOG.md
 
 # Package Files #
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
 *.war
 *.nar
 *.ear

@@ -18,11 +18,9 @@
 
 package org.comixedproject.plugins;
 
-import static junit.framework.TestCase.*;
+import static org.junit.jupiter.api.Assertions.*;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
+import java.util.*;
 import org.comixedproject.model.plugin.LibraryPlugin;
 import org.comixedproject.model.plugin.LibraryPluginProperty;
 import org.comixedproject.model.plugin.PluginType;
@@ -45,8 +43,8 @@ class GroovyLibraryPluginRuntimeTest {
   private static final String TEST_PROPERTY_NAME_2 = "test_property_2";
   private static final Integer TEST_PROPERTY_2_LENGTH = 64;
   private static final Long TEST_COMIC_BOOK_ID = 717L;
-  private static final List<Long> TEST_COMIC_BOOK_ID_LIST =
-      new ArrayList<>(Arrays.asList(TEST_COMIC_BOOK_ID));
+  private static final Set<Long> TEST_COMIC_BOOK_ID_LIST =
+      new HashSet<>(Arrays.asList(TEST_COMIC_BOOK_ID));
 
   @InjectMocks private GroovyPluginRuntime runner;
   @Mock private LibraryPlugin libraryPlugin;
