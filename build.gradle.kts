@@ -68,7 +68,7 @@ val groovyRuntime = configurations.create("groovyRuntime") {
 
 dependencies {
     // Provided by the ComiXed host application.
-    add("provided", "org.comixedproject:comixed-plugins:5.0-SNAPSHOT")
+    add("provided", "org.comixedproject:comixed-plugins:5.0.0-nightly.12")
 
     // Groovy runtime.
     groovyRuntime("org.apache.groovy:groovy:${property("groovyVersion")}")
